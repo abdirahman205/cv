@@ -1,0 +1,697 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description"
+        content="Abdirahman Mohamed Warsame — Software & Web Developer | AI Trainer | ML/DL Portfolio" />
+    <title>Abdirahman Mohamed Warsame — Personal Portfolio</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&family=Outfit:wght@400;600;800&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+
+    <!-- Stylesheet -->
+    <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+    <!-- ============================================================
+       BACKGROUND DECORATIVE BLOCS (GLOWS)
+       ============================================================ -->
+    <div class="blob blob-1"></div>
+    <div class="blob blob-2"></div>
+
+    <!-- ============================================================
+       HEADER / NAVIGATION
+       ============================================================ -->
+    <header class="header">
+        <div class="header__container">
+            <a href="#home" class="logo">
+                <span class="logo__brand">AMW</span><span class="logo__dot">.</span>
+            </a>
+
+            <nav class="nav" aria-label="Main navigation">
+                <ul class="nav__list" id="nav-links">
+                    <li class="nav__item"><a href="#home" class="nav__link nav__link--active">Home</a></li>
+                    <li class="nav__item"><a href="#about" class="nav__link">About</a></li>
+                    <li class="nav__item"><a href="#skills" class="nav__link">Skills</a></li>
+                    <li class="nav__item"><a href="#projects" class="nav__link">Projects</a></li>
+                    <li class="nav__item"><a href="#timeline" class="nav__link">Timeline</a></li>
+                    <li class="nav__item"><a href="#contact" class="nav__link">Contact</a></li>
+                </ul>
+            </nav>
+
+            <div class="header__actions">
+                <!-- Theme Toggle -->
+                <button id="theme-toggle" class="header__btn" aria-label="Toggle Theme">
+                    <i class="fas fa-sun"></i>
+                </button>
+
+                <!-- Mobile Menu Button -->
+                <button id="mobile-menu-toggle" class="header__btn mobile-btn" aria-label="Toggle navigation menu"
+                    aria-expanded="false" aria-controls="nav-links">
+                    <span class="mobile-btn__bar"></span>
+                    <span class="mobile-btn__bar"></span>
+                    <span class="mobile-btn__bar"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- ============================================================
+       MAIN CONTENT
+       ============================================================ -->
+    <main>
+
+        <!-- ── HOME / HERO SECTION ── -->
+        <section id="home" class="hero">
+            <div class="hero__container">
+                <div class="hero__content">
+                    <div class="hero__badge">
+                        <span class="hero__pulse"></span> Available for Hire & Collaboration
+                    </div>
+                    <h1 class="hero__title">
+                        Hi, I'm <br><span class="hero__name">Abdirahman Mohamed</span>
+                    </h1>
+                    <h2 class="hero__subtitle">
+                        I am a <span id="typewriter" class="typewriter">Software & Web Developer</span>
+                    </h2>
+                    <p class="hero__desc">
+                        Computer Science graduate of SIMAD University with hands-on experience building full-stack web
+                        and mobile applications, plus specialized skills in AI training, dataset preparation, and deep
+                        learning model validation.
+                    </p>
+                    <div class="hero__actions">
+                        <a href="#projects" class="btn btn--primary">
+                            <span>View Projects</span> <i class="fas fa-arrow-right"></i>
+                        </a>
+                        <a href="#contact" class="btn btn--outline">
+                            <span>Get in Touch</span> <i class="fas fa-paper-plane"></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="hero__avatar-container">
+                    <div class="hero__avatar-glow"></div>
+                    <div class="hero__avatar">
+                        <img src="react.jpeg" alt="Abdirahman Mohamed Warsame" class="hero__image" />
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── ABOUT / STATS SECTION ── -->
+        <section id="about" class="about section reveal">
+            <div class="container">
+                <span class="section-subtitle">Who I Am</span>
+                <h2 class="section-title">About Me</h2>
+
+                <div class="about__grid">
+                    <div class="about__text">
+                        <p class="about__paragraph">
+                            I am a passionate <strong>Computer Science Graduate (2026)</strong> from SIMAD University.
+                            Throughout my academic journey and practical work, I have focused heavily on engineering
+                            reliable software solutions and working with modern web and mobile ecosystems.
+                        </p>
+                        <p class="about__paragraph">
+                            My unique edge combined with Software Engineering is my hands-on exposure to <strong>AI
+                                Model Training</strong>, where I prepared and curated datasets, built DL evaluation
+                            pipelines using Python & Jupyter notebooks, and assessed validation results.
+                        </p>
+                        <p class="about__paragraph">
+                            I love building application engines across frontend and backend technologies while ensuring
+                            high levels of visual excellence, security, and responsive compatibility.
+                        </p>
+
+                        <div class="about__details-grid">
+                            <div class="about__detail">
+                                <span class="about__detail-label"><i class="fas fa-map-marker-alt"></i> Location:</span>
+                                <span class="about__detail-val">Mogadishu, Somalia</span>
+                            </div>
+                            <div class="about__detail">
+                                <span class="about__detail-label"><i class="fas fa-envelope"></i> Email:</span>
+                                <span class="about__detail-val">cabdiraxmanm737@gmail.com</span>
+                            </div>
+                            <div class="about__detail">
+                                <span class="about__detail-label"><i class="fas fa-phone-alt"></i> Phone:</span>
+                                <span class="about__detail-val">0616100797</span>
+                            </div>
+                            <div class="about__detail">
+                                <span class="about__detail-label"><i class="fab fa-github"></i> GitHub:</span>
+                                <span class="about__detail-val">github.com/abdirahman205</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="about__stats">
+                        <div class="stat-card">
+                            <span class="stat-card__number">9+</span>
+                            <span class="stat-card__label">Active Projects</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-card__number">2026</span>
+                            <span class="stat-card__label">SIMAD Graduate</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-card__number">100%</span>
+                            <span class="stat-card__label">Client Dedication</span>
+                        </div>
+                        <div class="stat-card">
+                            <span class="stat-card__number">AI/ML</span>
+                            <span class="stat-card__label">Tapping Skills</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── SKILLS SECTION ── -->
+        <section id="skills" class="skills section reveal">
+            <div class="container">
+                <span class="section-subtitle">My Stack</span>
+                <h2 class="section-title">Skills & Expertise</h2>
+
+                <div class="skills__grid">
+                    <!-- Programming -->
+                    <div class="skills-card">
+                        <div class="skills-card__header">
+                            <i class="fas fa-terminal"></i>
+                            <h3 class="skills-card__title">Programming</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-chip">TypeScript</span>
+                            <span class="skill-chip">JavaScript</span>
+                            <span class="skill-chip">Dart</span>
+                            <span class="skill-chip">Python</span>
+                            <span class="skill-chip">C#</span>
+                            <span class="skill-chip">PHP</span>
+                        </div>
+                    </div>
+
+                    <!-- Client-Side (Frontend) -->
+                    <div class="skills-card">
+                        <div class="skills-card__header">
+                            <i class="fas fa-desktop"></i>
+                            <h3 class="skills-card__title">Frontend Development</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-chip">React Native</span>
+                            <span class="skill-chip">Expo Mobile</span>
+                            <span class="skill-chip">Flutter</span>
+                            <span class="skill-chip">React.js</span>
+                            <span class="skill-chip">Next.js</span>
+                            <span class="skill-chip">HTML5 / CSS3</span>
+                        </div>
+                    </div>
+
+                    <!-- Server-Side (Backend) -->
+                    <div class="skills-card">
+                        <div class="skills-card__header">
+                            <i class="fas fa-server"></i>
+                            <h3 class="skills-card__title">Backend Development</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-chip">Node.js</span>
+                            <span class="skill-chip">Express.js</span>
+                            <span class="skill-chip">NestJS</span>
+                            <span class="skill-chip">ASP.NET Core</span>
+                            <span class="skill-chip">REST APIs</span>
+                            <span class="skill-chip">Firebase Admin</span>
+                        </div>
+                    </div>
+
+                    <!-- Databases -->
+                    <div class="skills-card">
+                        <div class="skills-card__header">
+                            <i class="fas fa-database"></i>
+                            <h3 class="skills-card__title">Database Systems</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-chip">MongoDB</span>
+                            <span class="skill-chip">PostgreSQL</span>
+                            <span class="skill-chip">SQLite</span>
+                            <span class="skill-chip">MySQL</span>
+                            <span class="skill-chip">Firebase Firestore</span>
+                        </div>
+                    </div>
+
+                    <!-- AI & Machine Learning -->
+                    <div class="skills-card">
+                        <div class="skills-card__header">
+                            <i class="fas fa-brain"></i>
+                            <h3 class="skills-card__title">AI & Machine Learning</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-chip">Dataset Preparation</span>
+                            <span class="skill-chip">Dataset Labeling / Cleaning</span>
+                            <span class="skill-chip">Deep Learning Basics</span>
+                            <span class="skill-chip">Model Evaluation & Testing</span>
+                            <span class="skill-chip">Jupyter Notebooks</span>
+                            <span class="skill-chip">Python AI Stack</span>
+                        </div>
+                    </div>
+
+                    <!-- Professional Practices -->
+                    <div class="skills-card">
+                        <div class="skills-card__header">
+                            <i class="fas fa-users-gear"></i>
+                            <h3 class="skills-card__title">Tools & Workflows</h3>
+                        </div>
+                        <div class="skills-tags">
+                            <span class="skill-chip">Git / GitHub</span>
+                            <span class="skill-chip">VS Code</span>
+                            <span class="skill-chip">Postman API Tool</span>
+                            <span class="skill-chip">Figma UI Design</span>
+                            <span class="skill-chip">Team leadership</span>
+                            <span class="skill-chip">Agile / Group Work</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── PROJECTS SECTION ── -->
+        <section id="projects" class="projects section reveal">
+            <div class="container">
+                <span class="section-subtitle">Portfolio Showcase</span>
+                <h2 class="section-title">Featured Projects</h2>
+
+                <!-- Filters -->
+                <div class="filters-container">
+                    <button class="filter-btn active" data-filter="all">All</button>
+                    <button class="filter-btn" data-filter="frontend">Frontend & Mobile</button>
+                    <button class="filter-btn" data-filter="backend">Backend & Fullstack</button>
+                    <button class="filter-btn" data-filter="ai">AI & Python</button>
+                </div>
+
+                <!-- Projects Grid -->
+                <div class="projects-grid">
+
+                    <!-- Project 1: Meat Delivery Mobile App -->
+                    <article class="project-card" data-categories="frontend backend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-truck-fast"></i></div>
+                            <h3 class="project-card__name">Meat Delivery Mobile App</h3>
+                            <p class="project-card__description">
+                                Cross-platform mobile delivery application built with Expo and Firebase featuring secure
+                                phone authentication, responsive checkout screens, and real-time order tracking.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">React Native</span>
+                                <span class="tech-tag">Expo</span>
+                                <span class="tech-tag">Firebase</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 2: ShopSphere -->
+                    <article class="project-card" data-categories="frontend backend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-shopping-bag"></i></div>
+                            <h3 class="project-card__name">ShopSphere</h3>
+                            <p class="project-card__description">
+                                Premium e-commerce client presenting category-based product selection, dynamic modular
+                                cart management, and high-fidelity dark-mode layout designs.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">React</span>
+                                <span class="tech-tag">TypeScript</span>
+                                <span class="tech-tag">Node.js</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 3: Deep Learning Dataset Project -->
+                    <article class="project-card" data-categories="ai">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-brain"></i></div>
+                            <h3 class="project-card__name">DL Dataset Project</h3>
+                            <p class="project-card__description">
+                                Prepared, curated, and evaluated structural datasets for ML training workflows.
+                                Programmed model assessment scripts and logged metric feedbacks.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">Jupyter</span>
+                                <span class="tech-tag">Python</span>
+                                <span class="tech-tag">TensorFlow</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 4: Car Rental Management -->
+                    <article class="project-card" data-categories="frontend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-car"></i></div>
+                            <h3 class="project-card__name">Car Rental Management</h3>
+                            <p class="project-card__description">
+                                Responsive browser client designed to manage car inventory, book active dates, and keep
+                                trace histories of custom rental details.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">JavaScript</span>
+                                <span class="tech-tag">HTML5</span>
+                                <span class="tech-tag">CSS3</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 5: Restaurant Management System -->
+                    <article class="project-card" data-categories="backend frontend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-utensils"></i></div>
+                            <h3 class="project-card__name">Restaurant Management System</h3>
+                            <p class="project-card__description">
+                                An active digital dashboard providing table-side meal orders selection, invoice print
+                                output, and daily backend reports.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">JavaScript</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 6: Qoobey1 PHP Web Portal -->
+                    <article class="project-card" data-categories="backend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-globe"></i></div>
+                            <h3 class="project-card__name">Qoobey1</h3>
+                            <p class="project-card__description">
+                                Structured client-server program implementing relational database logic, safe login
+                                filters, and dynamic dashboard views.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">PHP</span>
+                                <span class="tech-tag">MySQL</span>
+                                <span class="tech-tag">Bootstrap CSS</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 7: Personal Finance System -->
+                    <article class="project-card" data-categories="backend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-wallet"></i></div>
+                            <h3 class="project-card__name">Personal Finance System</h3>
+                            <p class="project-card__description">
+                                Lightweight dashboard app designed to track cash flows, configure budget notifications,
+                                and visualize monthly expense categories.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">NodeJS</span>
+                                <span class="tech-tag">Express</span>
+                                <span class="tech-tag">MongoDB</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 8: Teacher-Student Dashboard -->
+                    <article class="project-card" data-categories="backend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-chalkboard-user"></i></div>
+                            <h3 class="project-card__name">Teacher-Student Portal</h3>
+                            <p class="project-card__description">
+                                Web portal for schools to post assignments, request uploads, log grades, and communicate
+                                between student and educator.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">ASP.NET Core</span>
+                                <span class="tech-tag">C#</span>
+                                <span class="tech-tag">PostgreSQL</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Project 9: Player Attendance System -->
+                    <article class="project-card" data-categories="frontend">
+                        <div class="project-card__content">
+                            <div class="project-card__icon"><i class="fas fa-user-check"></i></div>
+                            <h3 class="project-card__name">Player Attendance System</h3>
+                            <p class="project-card__description">
+                                Mobile interface for sports coordinators to register roster details, record daily
+                                logins, and check analytics maps.
+                            </p>
+                            <div class="project-card__tech">
+                                <span class="tech-tag">Flutter</span>
+                                <span class="tech-tag">Dart</span>
+                                <span class="tech-tag">SQLite</span>
+                            </div>
+                            <div class="project-card__links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener">
+                                    <i class="fab fa-github"></i> <span>Github Code</span>
+                                </a>
+                            </div>
+                        </div>
+                    </article>
+
+                </div>
+
+                <div class="projects__more">
+                    <p>Find all repository details and logs directly on GitHub</p>
+                    <a href="https://github.com/abdirahman205" target="_blank" class="btn btn--outline" rel="noopener">
+                        <i class="fab fa-github"></i> <span>github.com/abdirahman205</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── EDUCATION & EXPERIENCE TIMELINE ── -->
+        <section id="timeline" class="timeline-section section reveal">
+            <div class="container">
+                <span class="section-subtitle">Academic & Professional Journey</span>
+                <h2 class="section-title">Education & Experience</h2>
+
+                <div class="vertical-timeline">
+                    <!-- Item 1: SIMAD University -->
+                    <div class="timeline-block">
+                        <div class="timeline-dot"><i class="fas fa-graduation-cap"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2022 — 2026</span>
+                            <h3 class="timeline-head">BSc in Computer Science</h3>
+                            <h4 class="timeline-sub">SIMAD University — Mogadishu, Somalia</h4>
+                            <p class="timeline-detail">
+                                Graduated with a solid foundation in computer science principles. Coursework included
+                                Software Engineering, Relational Database Management, Data Structures & Algorithms, and
+                                Applied Artificial Intelligence.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 2: AI Trainer Experience -->
+                    <div class="timeline-block">
+                        <div class="timeline-dot"><i class="fas fa-robot"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2025 — 2026</span>
+                            <h3 class="timeline-head">AI Trainer & Data Evaluator</h3>
+                            <h4 class="timeline-sub">Applied Coursework & Projects</h4>
+                            <p class="timeline-detail">
+                                Developed model validation protocols using Python and Jupyter Notebooks. Processed and
+                                clean-tagged raw dataset inputs for deep learning models. Evaluated predictive scores
+                                and documented error analyses to optimize accuracy metrics.
+                            </p>
+                        </div>
+                    </div>
+
+                    <!-- Item 3: Project Coordinator -->
+                    <div class="timeline-block">
+                        <div class="timeline-dot"><i class="fas fa-people-group"></i></div>
+                        <div class="timeline-content">
+                            <span class="timeline-date">2024 — 2026</span>
+                            <h3 class="timeline-head">Lead Student Engineer</h3>
+                            <h4 class="timeline-sub">SIMAD Group Projects</h4>
+                            <p class="timeline-detail">
+                                Chaired team activities and engineered core models for multiple project platforms
+                                including the Restaurant POS and Teacher-Student dashboards. Championed clean code
+                                reviews and continuous integration patterns on shared git streams.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ── CONTACT SECTION ── -->
+        <section id="contact" class="contact section reveal">
+            <div class="container">
+                <span class="section-subtitle">Get In Touch</span>
+                <h2 class="section-title">Contact Me</h2>
+
+                <div class="contact__grid">
+                    <div class="contact__info">
+                        <h3 class="contact__heading border-bottom">Let's Connect</h3>
+                        <p class="contact__text">
+                            I am open to discussions regarding software engineering roles, fullstack web development
+                            projects, or AI model training tasks. Reach out via email or any of my primary active
+                            channels below!
+                        </p>
+
+                        <div class="contact-methods">
+                            <div class="contact-card-item">
+                                <div class="contact-card-item__icon"><i class="fas fa-phone-alt"></i></div>
+                                <div class="contact-card-item__details">
+                                    <span class="contact-card-item__label">Call Me</span>
+                                    <a class="contact-card-item__link" href="tel:+252616100797">0616100797</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card-item">
+                                <div class="contact-card-item__icon"><i class="fas fa-envelope"></i></div>
+                                <div class="contact-card-item__details">
+                                    <span class="contact-card-item__label">Email Me</span>
+                                    <a class="contact-card-item__link"
+                                        href="mailto:cabdiraxmanm737@gmail.com">cabdiraxmanm737@gmail.com</a>
+                                </div>
+                            </div>
+
+                            <div class="contact-card-item">
+                                <div class="contact-card-item__icon"><i class="fas fa-map-marker-alt"></i></div>
+                                <div class="contact-card-item__details">
+                                    <span class="contact-card-item__label">Find Me</span>
+                                    <span class="contact-card-item__link">Mogadishu, Somalia</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="contact__social">
+                            <h3 class="contact__heading">Follow Me</h3>
+                            <div class="social-links">
+                                <a href="https://github.com/abdirahman205" target="_blank" rel="noopener"
+                                    aria-label="GitHub Profile">
+                                    <i class="fab fa-github"></i>
+                                </a>
+                                <a href="mailto:cabdiraxmanm737@gmail.com" aria-label="Email Address">
+                                    <i class="fas fa-envelope"></i>
+                                </a>
+                                <a href="tel:+252616100797" aria-label="Phone Call">
+                                    <i class="fas fa-phone"></i>
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Contact Form -->
+                    <div class="contact__form-container">
+                        <div class="contact__form-card">
+                            <h3 class="contact__form-heading">Send a Message</h3>
+
+                            <div id="form-feedback" class="form-feedback" style="display: none;"></div>
+
+                            <form id="contact-form" class="contact-form">
+                                <div class="form-group floating">
+                                    <input type="text" id="contact-name" class="form-input" placeholder=" " required />
+                                    <label for="contact-name" class="form-label">Full Name</label>
+                                </div>
+
+                                <div class="form-group floating">
+                                    <input type="email" id="contact-email" class="form-input" placeholder=" "
+                                        required />
+                                    <label for="contact-email" class="form-label">Email Address</label>
+                                </div>
+
+                                <div class="form-group floating">
+                                    <input type="text" id="contact-subject" class="form-input" placeholder=" "
+                                        required />
+                                    <label for="contact-subject" class="form-label">Subject</label>
+                                </div>
+
+                                <div class="form-group floating">
+                                    <textarea id="contact-message" class="form-input form-textarea" placeholder=" "
+                                        required></textarea>
+                                    <label for="contact-message" class="form-label">Type your message here...</label>
+                                </div>
+
+                                <button type="submit" class="btn btn--primary btn--full">
+                                    <span>Send Message</span> <i class="fas fa-paper-plane"></i>
+                                </button>
+                            </form>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ============================================================
+       FOOTER
+       ============================================================ -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer__content">
+                <a href="#home" class="logo">
+                    <span class="logo__brand">AMW</span><span class="logo__dot">.</span>
+                </a>
+                <p class="footer__copy">
+                    &copy; 2026 Abdirahman Mohamed Warsame. All rights reserved. Built with premium HTML, Custom CSS,
+                    and Vanilla JS.
+                </p>
+                <div class="footer__social">
+                    <a href="https://github.com/abdirahman205" target="_blank" rel="noopener"><i
+                            class="fab fa-github"></i></a>
+                    <a href="mailto:cabdiraxmanm737@gmail.com"><i class="fas fa-envelope"></i></a>
+                    <a href="tel:+252616100797"><i class="fas fa-phone"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Back to Top Float Button -->
+    <button id="back-to-top" class="back-to-top" aria-label="Scroll to top">
+        <i class="fas fa-arrow-up"></i>
+    </button>
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+</body>
+
+</html>
